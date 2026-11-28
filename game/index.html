@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Dash — The Great Turkey Escape</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2b1a10;
+    height: 100%;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  #frame {
+    border: 6px solid #7a4a21;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+    background: #f7e8c9;
+  }
+  canvas {
+    display: block;
+    width: 960px;
+    height: 540px;
+  }
+  #hint {
+    color: #e8c98f;
+    font-size: 14px;
+    margin-top: 10px;
+    text-align: center;
+    line-height: 1.5;
+  }
+  #hint b { color: #ffd98a; }
+  #selftest {
+    color: #8f8;
+    font-family: monospace;
+    font-size: 12px;
+    margin-top: 6px;
+    white-space: pre;
+  }
+</style>
+</head>
+<body>
+  <div id="frame"><canvas id="game" width="960" height="540"></canvas></div>
+  <div id="hint">
+    <b>WASD / Arrow keys</b> to run &nbsp;·&nbsp; <b>hold mouse</b> to steer &nbsp;·&nbsp;
+    <b>Space / Click</b> flap-dash &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute &nbsp;·&nbsp;
+    <b>Enter</b> start &nbsp;·&nbsp; <b>R</b> restart
+  </div>
+  <div id="selftest"></div>
+  <script src="src/config.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/input.js"></script>
+  <script src="src/world.js"></script>
+  <script src="src/turkey.js"></script>
+  <script src="src/farmer.js"></script>
+  <script src="src/hazards.js"></script>
+  <script src="src/render.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
